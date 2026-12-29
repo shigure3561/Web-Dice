@@ -85,6 +85,22 @@ body.light .theme{background:#e7eef8;color:#18304c;border-color:#a5b6cc}
 .webdice-footer a:hover{
     text-decoration:underline;
 }
+    /* 忍者AdMax 広告エリア */
+.webdice-ads {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 24px;
+    max-width: 1050px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.webdice-ad {
+    max-width: 100%;
+    text-align: center;
+}
 </style>
 </head>
 
@@ -308,7 +324,24 @@ $('roll').addEventListener('click',()=>{
 
 })();
 </script>
+<!-- 忍者AdMax 広告エリア -->
+<div class="webdice-ads">
 
+    <!-- 広告1 -->
+    <div class="webdice-ad">
+        <!-- admax -->
+        <script src="https://adm.shinobi.jp/s/21bb3f94def0c8e41b75bf71eb89c033"></script>
+        <!-- admax -->
+    </div>
+
+    <!-- 広告2 -->
+    <div class="webdice-ad">
+        <!-- admax -->
+        <script src="https://adm.shinobi.jp/s/32af56c24d6275555756ca8a26582594"></script>
+        <!-- admax -->
+    </div>
+
+</div>
 <!-- プライバシーポリシー -->
 <footer class="webdice-footer">
     <a href="https://shigure3561.github.io/Privacy-Policy/"
